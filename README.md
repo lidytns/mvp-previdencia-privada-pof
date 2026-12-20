@@ -34,4 +34,4 @@ O registro de despesa ficou mais frequente a cada quintil. Na análise principal
 
 Os resultados descrevem a amostra do Sudeste e foram calculados sem pesos amostrais. A ausência de registro de despesa é insuficiente para determinar se a unidade possuía um plano de previdência privada.
 
-O ChatGPT foi usado como apoio à programação, à conferência de cálculos, à elaboração de gráficos e à revisão da documentação.
+O ChatGPT foi usado como apoio à programação, à conferência de cálculos, à elaboração de gráficos e à revisão da documentação. Durante a preparação do trabalho, consultei o chatgpt para obter sugestões preliminares de redação. A conclusão entregue foi elaborada por mim a partir da minha interpretação dos resultados.
